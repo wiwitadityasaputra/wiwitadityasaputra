@@ -2,11 +2,48 @@
 ## Hi there 👋 welcome to my journey
 ### 2026
 #### October   
-- in progress
+<details>
+<summary>🚀 AI Assistant using one Agent</summary>
+
+```markdown
+Just very simple way to implement llm api
+User will sending request to CS-Agent
+CS-Agent will find cache first
+if not exist then call llm api
+i had put long instructions to make it works as expected    
+```
+[live v1](https://street-food-seven.vercel.app/menu?chatVersion=v1)
+ <details>
+ <summary>Screenshoot</summary>
+
+ ![Alt Text](https://github.com/wiwitadityasaputra/wiwitadityasaputra/blob/main/images/sf-chat-v1.png)
+ </details>
+ </details>
+
+<details>
+<summary>🚀 AI Assistant using multiple Agent</summary>
+
+```markdown
+User requests are received by the CS-Agent,   
+which acts as a central hub to route messages to specialized agents:   
+Waiters-Agent, Navigation-Agent, CulinaryAdvisor-Agent, and Rhetorician-Agent.   
+   
+Each agent handles a specific task.   
+If a task requires further action, the agent routes the message back to the CS-Agent,   
+which will then forward it to an unexecuted agent to continue processing.
+```
+[live v2](https://street-food-seven.vercel.app/menu?chatVersion=v2)
+ <details>
+ <summary>Screenshoot</summary>
+
+ ![Alt Text](https://raw.githubusercontent.com/wiwitadityasaputra/wiwitadityasaputra/refs/heads/main/images/sf-chat-v2.png)
+ </details>
+ </details>
+</details>
 
 #### September
 <details>
-<summary> 💻 Create city-guru project</summary>
+<summary> 🚀 Create city-guru project</summary>
  
 ```markdown
 city-guru is like mini geoguessr
@@ -98,7 +135,7 @@ and also try dump examp from some sites like: https://www.cloudcertprep.io & htt
 
 <details>
   <summary>
-    💻 Create street-food project 
+    🚀 Create street-food project 
   </summary>
   
 ```markdown
