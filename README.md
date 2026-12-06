@@ -1,6 +1,27 @@
 
 ## Hi there 👋 welcome to my journey
 ### 2026
+#### November   
+<details>
+<summary>🚀 RAG</summary>
+
+```markdown
+Build a Simple RAG System
+Tech Stack: Qdrant, Next.js, DeepSeek LLM
+Workflow:
+1. Users can upload a PDF file.
+2. Next.js processes the uploaded document.
+3. DeepSeek LLM parses and splits the document into smaller chunks.
+4. Each chunk is embedded and stored in a Qdrant collection.
+5. Once processing is complete, users can query the RAG system, and it will generate answers strictly based on the indexed data.
+```
+[Demo](https://street-food-seven.vercel.app/manager/rag-catalog/sf-collections-main)
+ <details>
+ <summary>Screenshoot</summary>
+
+ ![Alt Text](https://github.com/wiwitadityasaputra/wiwitadityasaputra/blob/main/images/sf-chat-v1.png)
+ </details>
+</details>
 #### October   
 <details>
 <summary>🚀 AI Assistant using one Agent</summary>
@@ -18,7 +39,7 @@ i had put long instructions to make it works as expected
 
  ![Alt Text](https://github.com/wiwitadityasaputra/wiwitadityasaputra/blob/main/images/sf-chat-v1.png)
  </details>
- </details>
+</details>
 
 <details>
 <summary>🚀 AI Assistant using multiple Agent</summary>
