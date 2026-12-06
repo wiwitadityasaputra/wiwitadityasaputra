@@ -3,6 +3,48 @@
 ### 2026
 #### November   
 <details>
+<summary>🚀 CI/CD Automation with AWS Services</summary>
+
+```markdown
+I am building an automated CI/CD pipeline using AWS services. 
+Once set up, every change or commit pushed to the prod branch will trigger the CI/CD workflow. 
+If the pipeline succeeds, the production URL will serve traffic from a new instance built from the latest commit.
+
+High-Level CI/CD Workflow
+1. Push a commit to AWS CodeCommit.
+2. Amazon EventBridge detects the change on the prod branch.
+3. EventBridge triggers AWS CodePipeline to start the CI/CD process.
+4. CodePipeline invokes AWS CodeBuild to build a new Docker image from the latest changes.
+5. CodeBuild pushes the image to Amazon ECR.
+6. CodePipeline invokes AWS CodeDeploy to run the deployment.
+7. Deployment runs on Amazon ECS using a blue/green deployment strategy.
+8. ECS launches EC2 instances according to the configured parameters.
+9. The new version is provisioned in the green target group.
+10. The load balancer gradually shifts traffic from the blue target group to green.
+11. All traffic is routed to the new system (in green).
+12. Once everything runs smoothly, the old system in the blue target group is terminated.
+
+AWS Services & Components Used
+* CloudFormation (Infrastructure as Code)
+* Systems Manager Parameter Store (configuration and secrets management)
+* IAM (roles and permissions)
+* CodeCommit (Git repository)
+* EventBridge (event-driven triggers)
+* CodePipeline (CI/CD orchestration)
+* CodeBuild (Docker image build)
+* ECR (container image registry)
+* Step Functions (workflow orchestration, if used alongside/within the pipeline)
+* ECS (container orchestration, running on EC2)
+* S3 (pipeline artifacts and storage)
+* ALB (Application Load Balancer)
+* Route 53 (DNS routing to the production endpoint)
+* CodeDeploy (blue/green deployment automation)
+* Source code (application codebase and build/deployment specs)
+```
+[Youtube](https://www.youtube.com/watch?v=lwU25eQ6OKs)
+</details>
+
+<details>
 <summary>🚀 RAG</summary>
 
 ```markdown
