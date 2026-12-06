@@ -3,7 +3,18 @@
 ### 2026
 #### November   
 <details>
-<summary>🚀 CI/CD Automation with AWS Services</summary>
+  <summary>⏳ Password Manager</summary>
+
+```markdown
+creating simple password manager using
+rust with axum as backend, 
+nextjs, react, tailwind & postgres for frontend
+wxt for browser extension
+maybe react native for mobile
+```
+</details>
+<details>
+<summary>🖥️ CI/CD Automation with AWS Services</summary>
 
 ```markdown
 I am building an automated CI/CD pipeline using AWS services. 
