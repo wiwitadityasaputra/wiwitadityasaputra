@@ -19,7 +19,7 @@ Workflow:
  <details>
  <summary>Screenshoot</summary>
 
- ![Alt Text](https://github.com/wiwitadityasaputra/wiwitadityasaputra/blob/main/images/sf-chat-v1.png)
+ ![Alt Text](https://github.com/wiwitadityasaputra/wiwitadityasaputra/blob/main/images/rag-01.png)
  </details>
 </details>
 #### October   
